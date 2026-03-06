@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Main</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><span id="secret">secret</span></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Personal projects:</h1>
+
+        <div class="portfolio-list">
+
+            <article class="portfolio-item">
+                <h2 class="title">SyncMP3 (server) <br>
+                    <a href="https://github.com/Erik-Backdahl/SyncMP3-Server">GitHub</a>
+                </h2>
+                <div class="content">
+
+                    <p>The end goal of this program is that a user can download an mp3 file on
+                        one device and then that file is automatically synced between all other devices
+                        connected to that users custom "network".<br>
+                    </p>
+                    <p style="font-style:italic;">Tech stack:</p>
+                    <div class="info-box">
+                        <img src="images/Csharp_logo.png" alt="C# logo" />
+                        <img src="images/vsc_logo.png" alt="vsc logo" />
+                        <img src="images/git_logo.png" alt="git logo" />
+                        <img src="images/github_logo.png" alt="github logo" />
+                        <img src="images/ssms_21.png" alt="ssms/sql server logo" />
+                        <img src="images/ef-core-featured.png" alt="entityframework logo" />
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item">
+                <h2 class="title">SyncMP3 (app) <br>
+                    <a href="https://github.com/Erik-Backdahl/SyncMP3App">GitHub</a>
+                </h2>
+                <div class="content">
+                    <p>This app works as an mp3 player. But thats boring the important part is
+                        how it interacts with the server and automatically requests new songs and alerts the server
+                        when a new file is detected</p>
+                    <p style="font-style:italic;">Tech stack:</p>
+                    <div class="info-box">
+                        <img src="images/Csharp_logo.png" alt="C# logo" />
+                        <img src="images/vsc_logo.png" alt="vsc logo" />
+                        <img src="images/git_logo.png" alt="git logo" />
+                        <img src="images/github_logo.png" alt="github logo" />
+                        <a href="https://avaloniaui.net/"><img src="images/256px-Avalonia_logo.png"
+                                alt="avalonia logo" /></a>
+                        <img src="images/mvvm_logo.png" alt="mvvm log" />
+                        <img src="images/sqlite_logo.png" alt="SQlite logo" />
+                        <img src="images/ef-core-featured.png" alt="entityframework logo" />
+                    </div>
+
+                </div>
+            </article>
+
+
+
+        </div>
+
+
+        <div class="portfolio-list" id="portfolio-list-school">
+            <h2>School Projects</h2>
+            <article class="portfolio-item">
+                <h2 class="title">Chas Challenge</h2>
+                <div class="content">
+                    <p>This hasnt started yet
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga et corporis provident minima
+                        itaque laudantium ex maxime mollitia veritatis hic repellendus tempora vel, soluta delectus,
+                        animi voluptatem corrupti, omnis eaque!</p>
+                    <p style="font-style:italic;">Tech stack:</p>
+                    <div class="info-box">
+                        <img src="images/Csharp_logo.png" alt="C# logo" />
+                        <img src="images/vsc_logo.png" alt="vsc logo" />
+                        <img src="images/git_logo.png" alt="git logo" />
+                        <img src="images/gitlab_logo.png" alt="gitlab logo" />
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Erik Bäckdahl. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#" id="emailBtn">Email</a>
+                <a href="https://www.linkedin.com/in/erik-b%C3%A4ckdahl/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Erik-Backdahl" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+    <div id="email-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+
+            <h2>Contact me:</h2>
+
+            <p style="font-weight:600;">erik.backdahl@gmail.com</p>
+
+
+        </div>
+    </div>
+    <div id="easter-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>what are you doing here</h2>
+            <img src="images/kekwait.png" alt="Easter Egg Bild">
+        </div>
+    </div>
+    </div>
+
+</body>
+
+</html>

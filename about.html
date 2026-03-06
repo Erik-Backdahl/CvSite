@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om mig</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html" class="active">Om mig</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><span id="secret">secret</span></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h1>Om mig</h1>
+
+
+        <section class="two-columns">
+            <div>
+
+                <p>
+                    I've always been interested in technology and how it makes our daily lives better.
+                    From a young age i have been following and learning but now im pursuing an education in
+                    .NET Fullstack development.
+                </p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odit nisi voluptatem, quaerat dolorem neque
+                exercitationem nulla vero non.
+                <p>
+
+                </p>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non exercitationem nemo dolorem nihil vitae
+                    asperiores mollitia illo minus consequatur dicta!
+                </p>
+            </div>
+
+            <div>
+                <img id="profilePic" src="images/profilePicture.jpg" alt="Arbetsbild">
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Erik Bäckdahl. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#" id="emailBtn">Email</a>
+                <a href="https://www.linkedin.com/in/erik-b%C3%A4ckdahl/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Erik-Backdahl" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+    <div id="email-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+
+            <h2>Contact me:</h2>
+
+            <p style="font-weight:600;">erik.backdahl@gmail.com</p>
+
+
+        </div>
+    </div>
+    <div id="easter-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>what are you doing here</h2>
+            <img src="images/kekwait.png" alt="Easter Egg Bild">
+        </div>
+    </div>
+</body>
+
+</html>
